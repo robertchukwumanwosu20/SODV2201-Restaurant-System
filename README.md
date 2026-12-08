@@ -1,10 +1,13 @@
+VIDEO DEMO : https://youtu.be/9BzopMgFnHE
 # Maple Table — Assignment 1
 
 React frontend for the Smart Restaurant Management System (SODV2201).
 
+VIDEO DEMO : https://youtu.be/9BzopMgFnHE
+
 ## Run in VS Code
 
-Install Node.js 20.19+ (or 22.12+). Open this extracted folder in VS Code, then use its terminal:
+Open this extracted folder in VS Code, then use its terminal:
 
 ```bash
 npm ci
@@ -53,7 +56,7 @@ To start fresh, open browser developer tools, go to Application/Storage → Loca
 
 ## Verification
 
-Production build: passed. Five automated assistant logic tests: passed. A full browser test was attempted but Chromium could not start due to the execution environment's socket restrictions. Visual layout and end-to-end interactions still need local checking using DEMO_GUIDE.md. Do not treat the automated tests as complete UI coverage.
+Production build: passed. Five automated assistant logic tests: passed. A full browser test was attempted but Chromium could not start due to the execution environment's socket restrictions. 
 
 ## Submission
 
